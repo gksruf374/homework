@@ -1,0 +1,85 @@
+/** @format  */
+
+.blog {
+    width: 50rem;
+    margin: 0 auto;
+}
+
+.login{
+    text-align: center;
+}
+
+.category{
+    border-top: 1px solid #000 ;
+    border-bottom: 1px solid #000;
+}
+
+.category li{
+    display: inline-block;
+    margin: 15px;
+}
+
+.category li:hover {
+    font-size: 18px;
+    text-decoration: underline;
+}
+
+.post {
+    border-bottom: 2px solid #000;
+}
+
+.post-content p {
+    font-weight: bold;
+}
+
+.post-content p:hover{
+    font-size: 18px;
+    text-decoration: underline;
+}
+
+.post-bottom{
+    color: gray;
+    font-size: 1rem;
+}
+
+.post-data{
+    color: gray;
+    font-size: 0.8rem;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.profile {
+    display: inline-block;
+    vertical-align: top;
+}
+
+
+.post-reaction{
+    color: gray;
+    font-size: 0.8rem;
+    margin: 10px;
+}
+
+.France{
+    text-align: right;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.France img:hover{
+    width: 250px;
+}
+
+.post-content p {
+    display: inline-block;
+}
+
+.toothbrush{
+    text-align: right;
+    display: inline-block;
+    vertical-align: top;
+}
+.toothbrush img:hover{
+    width: 250px;
+}
